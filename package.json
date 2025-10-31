@@ -1,0 +1,24 @@
+{
+  "name": "film-emulation-wasm",
+  "version": "0.1.0",
+  "description": "WASM-based film emulation pipeline for image processing",
+  "main": "pkg/film_emulation_wasm.js",
+  "scripts": {
+    "build": "wasm-pack build --target web --out-dir pkg",
+    "build:dev": "wasm-pack build --target web --dev --out-dir pkg",
+    "serve": "python3 -m http.server 8000",
+    "test": "wasm-pack test --node"
+  },
+  "keywords": [
+    "wasm",
+    "image-processing",
+    "film-emulation",
+    "color-grading",
+    "rust"
+  ],
+  "author": "Film Emulation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "wasm-pack": "^0.12.1"
+  }
+}

@@ -1,0 +1,21 @@
+[package]
+name = "film-emulation-wasm"
+version = "0.1.0"
+authors = ["Film Emulation Team"]
+description = "WASM-based film emulation pipeline for image processing"
+
+[lib]
+crate-type = ["cdylib"]
+
+[target.wasm32-unknown-unknown]
+# Enable some optimizations, but keep debug info for development
+[profile.release]
+opt-level = "s"
+debug = true
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[features]
+default = ["console_error_panic_hook"]
+console_error_panic_hook = ["dep:console_error_panic_hook"]
